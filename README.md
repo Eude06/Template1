@@ -2,8 +2,9 @@
 
 A clean, mobile-first one-page website template for small businesses and service providers who want a professional online presence. Built with HTML5, CSS3, Bootstrap 4 and JavaScript, with no build tools or backend required.
 
- 🔗 View the live demo
- Genesis template: Hero Section
+ 🔗 [View the live demo](https://eude06.github.io/Template1/)
+ 
+[Genesis template: Hero Section](./Images/hero.png)
 
 ## 🚀 Features
 
@@ -23,7 +24,7 @@ A clean, mobile-first one-page website template for small businesses and service
 -   **JavaScript:** Custom interactivity in Js/Javascript.js.
 -   **Bootstrap 4:** Responsive grid, navbar, carousel and components (bundled locally).
 - **jQuery 3.5.1:** Required by Bootstrap 4's JavaScript components (bundled locally).
-- **Popper.js 1.16:** Positioning for Bootstrap components (loaded from jsDelivr CDN).(bundled locally).
+- **Popper.js 1.16:** Positioning for Bootstrap components (loaded from jsDelivr CDN).
 - **Font Awesome:** Service and social media icons (loaded from a Font Awesome kit).
 - **Google Maps embed:** Location map in the contact section.
 
@@ -37,11 +38,12 @@ No installation or build step is needed. Bootstrap and jQuery are bundled in the
 ```bash
    git clone https://github.com/Eude06/Template1.git
    cd Template1
+   ```
 
 2. **Open it in your browser**
 Open index.html directly or use a local server such as the VS Code Live Server extension. 
 
-🎨 Customising the Template
+# 🎨 Customising the Template
 1. **Brand and navigation:** replace "Genesis" in the navbar and footer with your business name.
 2. **Hero:** swap the carousel images and headline text for your own.
 3. **Services, About, Team:** replace the placeholder text, icons, figures and names with your real content.
@@ -51,7 +53,7 @@ Open index.html directly or use a local server such as the VS Code Live Server e
 7. **Icons:** the template loads Font Awesome through a kit script near the bottom of index.html. For your own site, create a free kit at fontawesome.com and replace the kit URL, so you control which domains it works on.
 8. **Contact form:** the form is front-end only. To receive messages, connect it to a form service such as Formspree or Netlify Forms, or to your own backend.
 
-📁 Project Structure
+# 📁 Project Structure
 Template1/
 ├── index.html
 ├── CSS/
@@ -65,10 +67,10 @@ Template1/
 ├── images/
 └── README.md
 
-| Folder and file names are case-sensitive on GitHub Pages and Linux servers, so keep the capitalisation exactly as shown when you edit the <link> and <script> paths.
+> **Folder and file names are case-sensitive on GitHub Pages and Linux servers, so keep the capitalisation exactly as shown when you edit the `<link>` and `<script>` paths.**
 
-📄 Licence
+# 📄 Licence
 Free to use and adapt for personal and commercial projects. Replace all placeholder content and images with your own before publishing.
 
-👤 Author
-Eude Milomo: GitHub · Portfolio
+# 👤  Author
+Eude Milomo: [GitHub](https://github.com/Eude06) · [Portfolio](https://eude06.github.io/Template1/)
