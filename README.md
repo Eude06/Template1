@@ -54,6 +54,7 @@ Open index.html directly or use a local server such as the VS Code Live Server e
 8. **Contact form:** the form is front-end only. To receive messages, connect it to a form service such as Formspree or Netlify Forms, or to your own backend.
 
 # 📁 Project Structure
+```
 Template1/
 ├── index.html
 ├── CSS/
@@ -66,6 +67,7 @@ Template1/
 │   └── jquery-3.5.1.min.js
 ├── images/
 └── README.md
+```
 
 > **Folder and file names are case-sensitive on GitHub Pages and Linux servers, so keep the capitalisation exactly as shown when you edit the `<link>` and `<script>` paths.**
 
