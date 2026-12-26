@@ -73,4 +73,4 @@ Template1/
 Free to use and adapt for personal and commercial projects. Replace all placeholder content and images with your own before publishing.
 
 # 👤  Author
-Eude Milomo: [GitHub](https://github.com/Eude06) · [Portfolio](https://eude06.github.io/Template1/)
+Eude Milomo: [GitHub](https://github.com/Eude06) · [Portfolio](https://eude06.github.io/portfolio/)
